@@ -313,3 +313,4 @@ Dibuat oleh **Muhammad Salman Al Farisi** sebagai proyek riset sistem informasi 
 **🌐 [eduair.vercel.app](https://eduair.vercel.app)**
 
 </div>
+
